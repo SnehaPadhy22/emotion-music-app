@@ -107,7 +107,7 @@ python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 **Sneha Padhy**
 
 * GitHub: https://github.com/SnehaPadhy22
-* LinkedIn: linkedin.com/in/snehapadhy
+* LinkedIn: https://www.linkedin.com/in/snehapadhy
 
 ---
 
